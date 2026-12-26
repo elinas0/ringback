@@ -51,13 +51,6 @@ export default function App() {
   const calls = data?.calls ?? [];
   const selected = calls.find((c) => c.id === selectedId) ?? calls[0] ?? null;
 
-  // Keep the selected call valid after a reset.
-  useEffect(() => {
-    if (calls.length && !calls.some((c) => c.id === selectedId)) {
-      setSelectedId(calls[0].id);
-    }
-  }, [calls, selectedId]);
-
   useEffect(() => {
     const el = threadRef.current;
     if (el) el.scrollTop = el.scrollHeight;
