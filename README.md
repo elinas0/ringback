@@ -1,5 +1,7 @@
 # Ringback
 
+![Ringback dashboard: missed calls, text thread and booking in demo mode](docs/screenshot.avif)
+
 **Missed-call text-back demo.** A missed call gets a text back in seconds. The customer replies, picks a time, and a booking appears on one dashboard.
 
 This repo shows the full flow for a small service business (for example a plumber or an AC repair shop). It runs in **demo mode**: no API keys, no phone numbers to buy, no cost. Fake calls and fake texts are played by the server on a timer.
@@ -11,7 +13,7 @@ This repo shows the full flow for a small service business (for example a plumbe
 - **Booking** — a booking card with a confirmation code, the service, the time slot and the address.
 - **Counters** — missed calls, auto-texts sent, customer replies and bookings.
 
-Press **New missed call** to run the full flow live. Press **Reset** to go back to the sample calls.
+The screenshot above is from the running demo. Press **New missed call** to run the full flow live. Press **Reset** to go back to the sample calls.
 
 ## Quick start
 
@@ -93,6 +95,8 @@ ringback/
   server.js          Express server: API, demo flow on timers, serves the built app
   index.html         Vite page entry
   vite.config.js     React plugin and /api proxy for development
+  docs/
+    screenshot.avif  Dashboard screenshot used in this README
   src/
     main.jsx         React entry
     App.jsx          Dashboard: call list, text thread, booking card
